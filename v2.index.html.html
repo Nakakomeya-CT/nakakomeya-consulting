@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中米屋コンサルティング | 共に未来を築く、あなたのビジネスパートナー</title>
+    <!-- Interフォントを読み込み -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Interフォントを全体に適用し、日本語フォントを優先 */
+        body {
+            font-family: 'Inter', 'Noto Sans JP', sans-serif;
+            color: #1a202c; /* ダークグレーのテキスト */
+        }
+        /* メインカラー: プロフェッショナルなネイビーブルー */
+        .color-primary {
+            color: #1e3a8a;
+        }
+
+        .bg-primary {
+            background-color: #1e3a8a;
+        }
+        /* アクセントカラー: 親しみやすいティールグリーン */
+        .color-accent {
+            color: #14b8a6;
+        }
+
+        .bg-accent {
+            background-color: #14b8a6;
+        }
+
+        .border-accent {
+            border-color: #14b8a6;
+        }
+        /* 全てのセクションで角丸を強調 */
+        .rounded-xl {
+            border-radius: 1rem;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e3a8a',
+                        accent: '#14b8a6',
+                        'soft-gray': '#f8fafc',
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white">
+
+    <!-- ナビゲーションバー (ヘッダー) --><header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- ロゴ/会社名 --><a href="#" class="flex items-center">
+                    <!-- ロゴ画像を組み込み --><img src="C:\Users\せのゆうだい\OneDrive\デスクトップ\old\Logo.png" alt="Nakakomeya Consulting Logo" class="h-8 mr-2">
+                    <span class="text-2xl font-extrabold color-primary tracking-tight hidden sm:inline">
+                        中米屋<span class="text-accent">コンサルティング</span>
+                    </span>
+                </a>
+
+                <!-- デスクトップメニュー --><nav class="hidden md:flex space-x-8">
+                    <a href="#services" class="text-gray-600 hover:text-primary transition duration-150 font-medium">サービス</a>
+                    <a href="#approach" class="text-gray-600 hover:text-primary transition duration-150 font-medium">私たちの手法</a>
+                    <a href="#our-commitments" class="text-gray-600 hover:text-primary transition duration-150 font-medium">私たちの約束</a>
+                    <a href="#contact" class="bg-accent text-white py-2 px-4 rounded-full hover:bg-teal-700 transition duration-300 shadow-lg">
+                        お問い合わせ
+                    </a>
+                </nav>
+
+                <!-- モバイルメニューボタン --><button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-gray-700 hover:text-primary focus:outline-none">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- モバイルメニュー (非表示) --><div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-soft-gray">サービス</a>
+                <a href="#approach" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-soft-gray">私たちの手法</a>
+                <a href="#our-commitments" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-soft-gray">私たちの約束</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-white bg-accent hover:bg-teal-700">お問い合わせ</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ヒーローセクション: 理念とビジョン --><section class="bg-soft-gray py-20 sm:py-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between">
+                <!-- 左側のテキストコンテンツ --><div class="lg:w-1/2 mb-10 lg:mb-0">
+                    <p class="text-accent font-semibold text-lg mb-3">共に未来を築く</p>
+                    <h1 class="text-5xl sm:text-6xl font-extrabold color-primary leading-tight mb-6">
+                        あなたの<br class="hidden sm:block">ビジネスパートナー
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 max-w-lg">
+                        中米屋コンサルティングは、大手では実現できない「親身な傾聴」と「即座な実行力」で、貴社の本質的な成長をサポートします。
+                    </p>
+                    <a href="#contact" class="bg-primary text-white text-lg py-3 px-8 rounded-full hover:bg-blue-900 transition duration-300 shadow-xl transform hover:scale-105 inline-block">
+                        無料相談を予約する
+                    </a>
+                </div>
+                <!-- 右側のグラフィック (ロゴイメージに合わせた抽象的なイラスト) --><div class="lg:w-1/2 w-full flex justify-center">
+                    <img src="C:\Users\せのゆうだい\OneDrive\画像\相談する夫婦画像.jpg" alt="ビジネスの成長と連携をイメージする抽象的なグラフィック" class="w-full max-w-md h-auto rounded-xl shadow-2xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- サービスセクション --><section id="services" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-bold color-primary mb-4">私たちの提供するサービス</h2>
+                <p class="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
+                    私たちは、お客様のフェーズと課題に合わせたオーダーメイドのソリューションを提供します。
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- サービスカード 1: 戦略立案 --><div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-primary hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                        <!-- アイコン: ロケット (戦略/推進) --><div class="text-5xl color-primary mb-4 mx-auto w-fit">🚀</div>
+                        <h3 class="text-2xl font-bold mb-3 color-primary">戦略立案・事業開発</h3>
+                        <p class="text-gray-600">
+                            市場の機会分析から、実現可能なビジネスモデルの設計、新規事業立ち上げまでを一気通貫でサポートします。
+                        </p>
+                    </div>
+
+                    <!-- サービスカード 2: DX推進 --><div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-accent hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                        <!-- アイコン: デジタル --><div class="text-5xl color-accent mb-4 mx-auto w-fit">💡</div>
+                        <h3 class="text-2xl font-bold mb-3 color-primary">デジタル・トランスフォーメーション</h3>
+                        <p class="text-gray-600">
+                            最新テクノロジーを活用した業務効率化、データ活用の基盤構築など、全社的なDXを強力に推進します。
+                        </p>
+                    </div>
+
+                    <!-- サービスカード 3: 組織開発 --><div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-primary hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                        <!-- アイコン: チーム --><div class="text-5xl color-primary mb-4 mx-auto w-fit">👥</div>
+                        <h3 class="text-2xl font-bold mb-3 color-primary">組織・人材開発</h3>
+                        <p class="text-gray-600">
+                            企業文化の醸成、リーダーシップ研修、従業員エンゲージメント向上など、組織の活力を最大化します。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 私たちの手法 (親しみやすいアプローチ) --><section id="approach" class="py-16 sm:py-24 bg-soft-gray">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <!-- 左側の画像 (ロゴイメージに合わせた抽象的なイラスト) --><div class="w-full h-96 bg-gray-300 rounded-xl shadow-xl flex items-center justify-center p-6">
+                        <img src="C:\Users\せのゆうだい\OneDrive\画像\オフィスでの談笑.png" alt="チームワークと協調性を表す抽象的なグラフィック" class="w-full h-full object-cover rounded-lg">
+                    </div>
+                    <!-- 右側のテキストコンテンツ --><div class="lg:pl-8">
+                        <p class="text-accent font-semibold text-lg mb-3">私たちの強み</p>
+                        <h2 class="text-4xl font-bold color-primary mb-6">
+                            傾聴から生まれる、本質的な解決
+                        </h2>
+                        <p class="text-gray-600 mb-8 text-lg">
+                            私たちは、大規模なレポートを作成するだけでなく、お客様の現場に深く入り込み、真の課題を抽出することから始めます。柔軟な発想と、迅速かつ着実な実行力で、成果に繋がる伴走型のコンサルティングを提供します。
+                        </p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <span class="text-accent font-bold text-xl mr-3 mt-1">✓</span>
+                                <span class="text-gray-700 text-lg">親身な傾聴: 表面的な課題ではなく、組織の奥にある声を聞き出します。</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-accent font-bold text-xl mr-3 mt-1">✓</span>
+                                <span class="text-gray-700 text-lg">柔軟な対応力: 大手ファームのような固定化された手法にとらわれません。</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-accent font-bold text-xl mr-3 mt-1">✓</span>
+                                <span class="text-gray-700 text-lg">現場での実行: 実行フェーズまで責任を持って伴走します。</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 私たちの約束 (旧: 導入事例) --><section id="our-commitments" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-bold color-primary mb-4">私たちの約束 (Our Commitments)</h2>
+                <p class="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
+                    中米屋コンサルティングが、貴社のビジネスに提供する価値をお約束します。
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                    <div class="bg-soft-gray p-6 rounded-xl shadow-md">
+                        <p class="text-sm text-gray-500">Commitment 1</p>
+                        <h3 class="text-xl font-semibold color-primary my-2">未来志向の戦略策定</h3>
+                        <p class="text-gray-600">
+                            現状分析に留まらず、市場の未来を見据えた実現性の高い戦略を共に練り上げ、具体的な行動計画へと落とし込みます。
+                        </p>
+                    </div>
+                    <div class="bg-soft-gray p-6 rounded-xl shadow-md">
+                        <p class="text-sm text-gray-500">Commitment 2</p>
+                        <h3 class="text-xl font-semibold color-primary my-2">実践と成果へのこだわり</h3>
+                        <p class="text-gray-600">
+                            机上の空論ではなく、現場で実践できる具体的な施策を提案。結果として現れる「目に見える成果」に強くコミットします。
+                        </p>
+                    </div>
+                    <div class="bg-soft-gray p-6 rounded-xl shadow-md">
+                        <p class="text-sm text-gray-500">Commitment 3</p>
+                        <h3 class="text-xl font-semibold color-primary my-2">持続可能な成長支援</h3>
+                        <p class="text-gray-600">
+                            一度の支援で終わらず、貴社が自律的に成長し続けられるよう、組織文化の醸成や人材育成を含めた長期的なサポートを行います。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- お問い合わせセクション --><section id="contact" class="py-16 sm:py-24 bg-primary">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-white mb-4">最初の一歩を共に踏み出しましょう</h2>
+                    <p class="text-xl text-indigo-200">
+                        貴社のビジネスの未来について、まずはお気軽にご相談ください。
+                    </p>
+                </div>
+                <div class="bg-white p-8 sm:p-10 rounded-xl shadow-2xl">
+                    <!-- Google Formsを直接埋め込む場合は iframe を使用します --><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdT4-2Ft2tixVEwlNC4PNq2weWmMUtGibyz7nbo8GQKzSucNQ/viewform?embedded=true"
+                                                                         width="100%"
+                                                                         height="824"
+                                                                         frameborder="0"
+                                                                         marginheight="0"
+                                                                         marginwidth="0"
+                                                                         class="rounded-lg shadow-inner">
+                        読み込んでいます…
+                    </iframe>
+                    <p class="text-center text-sm text-gray-500 pt-4">
+                        ご入力いただいた個人情報は、プライバシーポリシーに基づき適切に管理いたします。
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- フッター --><footer class="bg-gray-800 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <!-- 著作権情報 --><p class="text-gray-400 text-sm mb-4 md:mb-0">
+                &copy; 2025 Nakakomeya Consulting. All rights reserved.
+            </p>
+            <!-- リンク --><div class="space-x-4 text-sm">
+                <a href="#" class="hover:text-accent transition duration-150">プライバシーポリシー</a>
+                <a href="#" class="hover:text-accent transition duration-150">サイトマップ</a>
+                <a href="#contact" class="hover:text-accent transition duration-150">採用情報</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu Toggle -->
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function () {
+            var mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // モバイルメニューでリンクをクリックしたらメニューを閉じる
+        document.querySelectorAll('#mobile-menu a').forEach(item => {
+            item.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
